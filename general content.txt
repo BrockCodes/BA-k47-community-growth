@@ -1,0 +1,714 @@
+BOLT ACTION V3 AND KONFLICT47 V2 – PLAYTEST DEMO RULES FRAMEWORK
+For public demonstrations, learn-to-play sessions, and league intros.
+Purpose and Format
+This demo framework is designed to:
+Teach core game flow (orders, shooting, assault, morale).
+Run cleanly within 45–60 minutes.
+Function with small balanced forces (~250–300 points per side).
+Fit on a 4’ × 4’ board or smaller (3’ × 3’ for very short demos).
+For simplicity you can ignore the transport/armored car, and build this from just ONE box of infantry with 30 models. 
+Each side fields:
+1 Lieutenant (Regular) with 2 escorts (SMGs or rifles)
+2 Infantry squads (8–10 men each, armed appropriately)
+1 Transport or light vehicle (Armoured Car, Jeep, or Half Track
+Scenario Setup
+Table Size: 4’ × 4’ or 3’ × 3’ for quick play
+Game Length: 6 turns or 1 hour (whichever comes first)
+Objective: Control one central objective or achieve scenario-specific conditions (e.g., “hold the hill,” “escort the vehicle,” or “capture the radio tower”).
+Deployment Zones:
+Each force deploys within 12” of its own table edge.
+Infantry units must start on the table; vehicles may start in reserve and enter from friendly edge on Turn 2.
+Simplified Order Dice Pool
+Each unit receives 1 order die as normal.
+Keep the full BA3 order system, but only teach these orders:
+Advance
+Fire
+Run
+Down
+Rally
+Reserve, Ambush, and Outflank may be introduced once players are comfortable.
+Movement Simplifications
+Infantry: 6” Advance, 12” Run.
+Vehicles: 9” Advance, 18” Run (light), or 6”/12” (medium).
+Turning: Light vehicles may pivot freely when moving. Tanks pivot at start/end of movement.
+Terrain:
+Open: normal move.
+Rough (craters, rubble, jungle): -3” to Advance/Run.
+Buildings: entry/exit = 6” move; counts as hard cover.
+Shooting Rules (Simplified for Demo)
+Measure range and declare targets before rolling.
+To Hit Modifiers:
+Base: 3+
+Long range: +1
+Small team: +1
+Down: +1
+Soft cover: +1
+Hard cover: +2
+To Wound: Use full rule table (based on weapon Strength vs Target Toughness = Infantry or Vehicle).
+Pinning: Each hit (even if no wound) causes 1 Pin marker.
+Morale: At 2+ pins, a unit must take an Order Test before acting (2d6 ≤ Morale minus Pins).
+Assault (Close Combat)
+Teach this after the first 2 turns.
+Must begin within 6” and declare Run into Assault.
+Attacker moves into contact; both sides roll attacks (1 per model).
+Compare casualties — winner removes all enemy models in melee range.
+Surviving loser is destroyed or forced to retreat D6”.
+Morale and pins are ignored during close combat for simplicity.
+Vehicles (Light Playtest Rules)
+For demo play, restrict to Damage Value 7+ to 8+.
+Vehicle Hit Table (Simplified):
+Small Arms: need 6 to glance, 7+ to pen (only at very close range).
+Anti-Tank Rifles or Light AT Guns: Pen +2 to +4.
+Roll on Vehicle Damage Table if Pen achieved:
+1–2: Crew Shaken (1 pin)
+3–4: Immobilized (no Run)
+5–6: Knocked Out
+No Hull Down, Turret Jam, or special ammo rules in demos.
+Morale and Rally (Simplified)
+Units test morale when:
+Reduced to half strength.
+Taking an Order Test under 2+ pins.
+When the officer within 6” is killed.
+Rally Order:
+Automatically removes D3+1 Pins, then acts as Down.
+Game End Conditions
+Game ends at Turn 6 or time limit.
+Count victory points:
++1 for each enemy squad destroyed.
++2 for objective held.
++1 for destroying the enemy vehicle.
+Draw on equal score.
+Optional Teaching Extensions
+For longer sessions (experienced players or multi-round demos), add one of the following layers:
+Ambush and Reserve rules.
+Artillery or Sniper team (as a teaching unit).
+Special Weapons (LMGs, Flamethrowers, or Anti-Tank Rifles).
+Morale modifiers from Officers (+1 within 6”).
+Playtest Focus Notes
+During each demo, record:
+Length of time per turn.
+How fast players pick up Orders and Pinning.
+Confusion points (Ambush, morale tests, vehicle damage).
+Demo Objective Summary Sheet (Examples)
+Scenario
+Objective
+Table Setup
+Patrol Sweep
+Control center marker at end of Turn 6
+Small ruined village or crossroads
+Breakthrough
+Exit 1 unit and vehicle off far edge
+Open field with 1 road
+Hold Until Relieved
+Defend single building for 6 turns
+Stone house or trench line
+Escort Duty
+Keep transport alive and moving
+One vehicle starts at midpoint
+Contact at the Ridge
+Eliminate enemy Lieutenant’s unit
+Elevated ridge terrain
+
+
+Demo Force Templates
+U.S. 77th Infantry (Okinawa, 1945)
+Lieutenant (Regular) + 2 Escorts
+2x Rifle Squads (10 men, 1 BAR each)
+1x M3A1 Scout Car (Recce, MMG)
+German DAK (North Africa, 1942)
+Leutnant (Regular) + 2 Escorts
+2x Grenadier Squads (Kar98k, 1 LMG each)
+1x Sd.Kfz 222 Armoured Car (MMG)
+12th Panzer Division (Eastern Front, 1944)
+Leutnant (Veteran) + 2 Escorts
+2x Panzergrenadier Squads (STG44, 1 Panzerfaust per squad)
+1x Sd.Kfz 251 Half-track (LMG)
+Imperial Japanese Army (Okinawa, 1945)
+Lieutenant (Veteran) + 2 Escorts
+2x Rifle Squads (Type 99 rifles, 1 LMG)
+1x Type 95 Kurogane or Ha-Go Light Tank
+Demo Kit Checklist
+Order Dice Bag and Dice
+Pin Markers (red or yellow counters)
+Smoke / Blast Templates
+Tape Measure and Rulers
+3 Objective Markers
+Scenario Sheet (1 per player)
+Simplified Turn Tracker Card
+Reference Sheet (Orders + To-Hit Modifiers)
+
+
+KONFLIKT ’47 — DEMO SCENARIOS
+Standard Demo Force Format
+1 Officer (no escorts)
+2 Standard Bolt Action Infantry Squads
+1 Rift-Tech Infantry Squad (from Konflikt ’47)
+1 Light Vehicle or Transport
+Average force size: 400–500 points
+Game Length: 6 Turns or 1 hour
+Board Size: 4’×4’ (or 3’×3’ for quick play)
+1. Rift in the Rain
+Setting: Okinawa, 1945
+Forces:
+U.S. 77th Infantry + Firefly Squad vs Imperial Japanese Army + Battleframe Infantry
+Narrative:
+A Rift fissure has opened in a bomb crater during a storm near Shuri Ridge. Both sides attempt to secure the energy anomaly before it collapses.
+Objectives:
+Control the Rift Marker at game end.
+Units within 3” count as controlling if no enemy present.
+Special Rules:
+Rift Surge: At the end of each turn, roll a D6. On a 5–6, every unit within 6” of the Rift Marker receives one Pin.
+Heavy Rain: Long-range shots suffer an additional +1 to hit.
+Terrain: Jungle terrain, one central crater, sandbag defenses.
+2. Desert Relic
+Setting: Tunisia, 1943
+Forces:
+German DAK + Stahltruppen Squad vs U.S. Infantry + Firefly Squad
+Narrative:
+A Rift relic has been uncovered in the dunes. Both sides scramble to seize it before Allied bombers arrive.
+Objectives:
+Capture and hold the central objective crate.
+Each turn you control it uncontested: +1 VP.
+Special Rules:
+Desert Mirage: All shots beyond 18” suffer –1 to hit.
+Heat Distortion: Tesla weapons (U.S.) reroll results of 1 to hit.
+Terrain: Desert with low dunes, 1 crashed plane, small ruins.
+3. Echoes of Smolensk
+Setting: Eastern Front, 1944
+Forces:
+Soviet Infantry + Siberian Terror Squad vs German Grenadiers + Stahltruppen
+Narrative:
+The Soviets awaken an old Rift bunker near Smolensk. Both forces clash in a snow-filled industrial ruin.
+Objectives:
+Secure and hold the central bunker by Turn 6.
++2 VP for control; +1 VP for destroying enemy Rift unit.
+Special Rules:
+Frozen Ground: Infantry Run distance reduced by 2”.
+Rift Cold: Any unit within 6” of the bunker at turn start must test Morale; failure adds 1 Pin.
+Terrain: Urban ruins, factory pipes, snow effects.
+4. The Phantom Convoy
+Setting: Normandy, 1945
+Forces:
+British Infantry + Automated Infantry (HMGs) vs German Grenadiers + Totenkorps
+Narrative:
+An abandoned convoy containing Rift generators sits on a rural road. Both sides rush to recover the cargo.
+Objectives:
+Each truck model = objective worth +1 VP.
+Most points by Turn 6 wins.
+Special Rules:
+Fog of War: Visibility 24” max on first 2 turns.
+AI Coordination: Automated Infantry ignore the first Pin they would receive each turn (representing automated targeting).
+Terrain: French hedgerows, road with 2 truck objectives.
+5. The Frozen Signal
+Setting: Murmansk, 1945
+Forces:
+Soviet Infantry + Siberian Terror Squad vs British Infantry + Automated Infantry (HMGs)
+Narrative:
+A Rift beacon hidden in an abandoned weather station has reactivated, emitting signals to orbit. Both nations want it contained.
+Objectives:
+Deactivate or secure the Beacon objective.
+To deactivate, a unit must spend a full turn within 3” with no enemies nearby.
+Special Rules:
+Extreme Cold: Roll D6 at start of each turn; on a 1, all weapons with moving parts (HMGs, LMGs, SMGs) jam on rolls of 1 for that turn.
+Beacon Pulse: On Turn 3 and 5, place a 3” Rift blast on the beacon (HE 3”, +1 Pen, 1 Pin).
+Terrain: Snow hills, comms tower, bunkers.
+6. The Rift Harvest
+Setting: Germany, April 1945
+Forces:
+U.S. 77th Infantry + Firefly Squad vs 5th Schattenkorps + Nachtelban Squad
+Narrative:
+The Allies push into a factory complex where the Germans have begun harvesting Rift energy crystals.
+Both sides engage in brutal close-quarters fighting inside the complex.
+Objectives:
+Each side has 3 Rift Containers. Capture enemy containers for +1 VP each.
+Special Rules:
+Indoor Fighting: No unit may Run more than 6”. All vehicles count as Open-topped inside.
+Rift Feedback: When a Rift unit is destroyed, all units within 6” test Morale or take D3 Pins.
+Terrain: Industrial warehouse, machinery, catwalks, smoke markers.
+Rift Infantry Reference (for scenario consistency)
+Nation
+Unit
+Demo Traits
+Visual/Narrative Role
+United States
+Firefly Infantry Squad
+Jet-pack, Tesla Rifles, flight/hover rule
+Mobile elite shock troopers
+Germany
+Nachtelban or Stand ins.
+Mutant Infantry like Terror Squad.
+Fast moving, or ambush 
+Japan
+Battleframe Infantry
+Mechanized suits, high assault, low ranged
+Suicide assault specialists
+Soviet Union
+Siberian Terror Squad
+Regenerating mutants, fear-causing
+Terror shock troops
+Britain
+Automated Infantry (HMGs)
+Slow, immune to pins, strong shooting
+Defensive AI troopers
+
+
+Demo Force Balancing Notes
+Keep Rift squads to 3–6 models max for teaching.
+Limit Rift rules to one signature trait each (Tesla Arc, Armor Save, or Fear).
+Vehicles remain Damage Value 7+ or 8+ only.
+Emphasize Bolt Action flow first, then layer in Rift effects from Turn 3 onwards.
+Emphasize lack of vehicles for this, as the rifle infantry are pretty strong as is.
+1. Template Types and Sizes
+Bolt Action and Konflikt ’47 primarily use circular templates for explosions and smoke markers for line-of-sight blocking.
+You’ll want these:
+Template
+Diameter
+Purpose
+Color Code
+Small Blast Template
+2”
+Hand grenades, light mortars, small explosives
+Transparent Yellow or Amber
+Medium Blast Template
+3”
+Standard mortar, HE (2”) shells, light vehicle explosions
+Transparent Orange
+Large Blast Template
+4”
+Heavy mortar, medium/heavy HE, artillery strikes
+Transparent Red
+Smoke Template (Small)
+3”
+Infantry smoke grenades
+Opaque White or Milky Gray
+Smoke Template (Large)
+6”
+Vehicle smoke launchers, off-board artillery smoke, scenario effects
+Clouded White or Gray with black rim
+
+Optional (Konflikt ’47):
+Template
+Diameter
+Purpose
+Color
+Tesla Arc Burst
+2”
+Tesla, Rift or energy splash
+Blue transparent
+Plasma / Rift Pulse
+3”
+Rift energy weapons, Rift explosions
+Purple transparent
+
+
+2. Recommended Materials
+You can make or print templates in several ways:
+Acrylic Cut
+Order from Etsy, Litko, or local makers.
+2 mm clear acrylic with colored tint.
+Laser-engrave labels (“2″ Blast,” “Smoke”).
+Durable and convention-safe.
+Printable Transparency Sheets
+Print on clear acetate (laser printer).
+Use the included circles on a 8.5×11” sheet, cut out with scissors.
+Label edges with a Sharpie and back with a thin rim of paint or tape to mark diameter.
+Foam or Cardboard Prototypes
+For quick builds or senior-center teaching.
+Cut circles from white/gray foam board, write “SMOKE 3″” or “HE 2″” directly.
+Advantage: cheap and easy to replace.
+3. Rules Alignment (Bolt Action v3 and Konflikt ’47)
+Blast Templates
+When a weapon uses “HE (X)” or area effect, place the corresponding template centered on the target model.
+Roll to hit as normal.
+Every model touched by the template counts as hit once.
+Roll To Wound as usual, then apply D3 pins to the target unit.
+Smoke Templates
+Placed where the smoke shell or grenade lands.
+Blocks line of sight through and into the template.
+Lasts until the end of the next turn (or longer if scenario specifies).
+Units can move through smoke as normal but cannot draw LoS through it.
+Konflikt ’47 Additions
+Tesla, Rift, or plasma weapons use the same blast rules but have added effects (e.g., pinning + automatic morale test if Tesla Arc).
+You may use colored energy templates for teaching clarity.
+4. Quick-Reference Rules Cards (printable for table)
+Each template should have a matching 2” × 3” rules card that sits next to it or slides into a binder sleeve.
+Example card text:
+Small Blast (2”)
+Used for: Grenades, light mortars, small HE
+Place centered on target model.
+All models touched = hit once.
+Roll To Wound normally.
+Apply D3 pins.
+Medium Blast (3”)
+Used for: HE (2”) weapons, medium mortars
+All models under template = hit.
+Apply D3 pins (HE (2”)).
+Smoke (3” / 6”)
+Blocks LoS completely through template.
+Remains in play until end of next turn.
+No To-Hit rolls required; deviation 2D6” if indirect.
+Tesla Arc (2”) (K47 only)
+All units touched: roll D6 per model; 5+ = Pin.
+If a model is killed, Arc jumps D6” to next unit once.
+5. Printable Overlay Design Layout (for you to make)
+To create your own printable set:
+
+This gives you a uniform, lightweight, color-coded template set you can keep in your demo kit binder with the order dice and reference cards.
+6. Suggested Kit Inventory
+Item
+Quantity
+Notes
+2″ Blast Templates
+4
+For grenades / small HE
+3″ Blast Templates
+3
+Mortars, mid-level HE
+4″ Blast Templates
+2
+Artillery, large HE
+3″ Smoke Templates
+3
+Infantry smoke grenades
+6″ Smoke Templates
+2
+Vehicle / artillery smoke
+2″ Tesla Arc (Blue)
+2
+K47
+3″ Rift Pulse (Purple)
+1
+K47 heavy energy weapons
+
+Total: 17 templates covers any 2-table demo event.
+7. Practical Use for Demos
+Keep all templates and cards in a 6”×9” binder pouch.
+Label each template on the rim (e.g., “HE-2,” “Smoke-3”).
+When teaching, hand players the card and template together.
+Between turns, drop them in a “used” pile to avoid clutter.
+
+Objective markers can be printed.
+
+
+
+
+BOLT ACTION / KONFLIKT ’47 DEMO SCENARIO SHEET
+Scenario Title: ___________________________________________
+Table Size: ☐ 3’×3’  ☐ 4’×4’  ☐ 6’×4’   Game Length: ☐ 6 Turns ☐ 7 Turns ☐ Time Limit: _______
+Date: _____________________   Location / Store: ________________________________
+Player Name: ____________________________  Faction / Nation: ___________________________
+
+OBJECTIVE
+Summarize the mission goal clearly and simply.
+Example: “Secure and hold the central radio station by the end of Turn 6.
+Control is defined by having more friendly models within 3” of the objective than your opponent.”
+Write scenario-specific objective here:
+
+FORCES IN PLAY
+Unit
+Type
+Quality
+Notes / Upgrades
+1.
+Officer (Lt) + 2 Escorts
+Regular / Veteran
+_________________________
+2.
+Infantry Squad
+Regular / Veteran
+_________________________
+3.
+Infantry Squad
+Regular / Veteran
+_________________________
+4.
+Transport / Light Vehicle
+Regular / Veteran
+_________________________
+5.
+Optional Support Unit
+
+
+_________________________
+
+Total Points: ____________  Order Dice Total: ____________
+
+DEPLOYMENT
+Element
+Deployment Zone
+Notes
+Your Units
+Within 12” of own table edge
+
+
+Enemy Units
+Opposite edge / Scenario defined
+
+
+Reserves
+Enter from friendly edge on Turn ___
+
+
+Objectives
+Marked before game start
+
+
+
+Sketch your deployment zone (optional):
+[  Draw area here  ]
+
+SPECIAL RULES (Scenario Modifiers)
+☐ Environmental ☐ Weather ☐ Night ☐ Rift-Tech (K47) ☐ Others
+List active special rules for this demo:
+
+Example options:
+Dust Storm (North Africa): –1 to hit at ranges beyond 12”.
+Cave Entrances (Okinawa): Count as Buildings; hard cover, no vehicle entry.
+Tesla Discharge (K47): When a Rift unit dies, all within 6” roll D6; 6 = 1 pin.
+TURN TRACKER
+Turn
+Your Notes (key events, units lost, etc.)
+1
+____________________________________________
+2
+____________________________________________
+3
+____________________________________________
+4
+____________________________________________
+5
+____________________________________________
+6
+____________________________________________
+7
+____________________________________________
+
+
+VICTORY POINTS
+Condition
+Points
+Earned
+Each enemy unit destroyed
++1
+___
+Each objective held at end of game
++2
+___
+Your officer survives
++1
+___
+Opponent’s officer destroyed
++1
+___
+Secondary / scenario-specific goal
++?
+___
+Total Victory Points
+
+
+_____
+
+Result: ☐ Win ☐ Draw ☐ Loss
+
+POST-GAME NOTES
+Use this section for improvement tracking or player feedback.
+Rules Confusion / Clarifications:
+
+What Worked Well:
+
+Suggestions / Future Adjustments:
+
+Scenario Environment Summary (reference for table operator)
+Terrain Type
+Cover Type
+Movement Modifier
+Open ground
+None
+Normal
+Light vegetation / rubble
+Soft cover
+–
+Dense jungle / ruins
+Hard cover
+–3” movement
+Buildings / bunkers
+Hard cover
+Enter/exit 6”
+Smoke template
+Blocks LoS
+–
+
+
+BOLT ACTION / KONFLIKT '47 QUICK REFERENCE SHEET
+1. ORDERS SUMMARY
+Order
+Description
+Notes
+ADVANCE
+Move up to 6" (Infantry) or 9" (Vehicle), then shoot with a –1 to hit.
+Standard combat move; teaches core move + fire sequence.
+RUN
+Move up to 12" (Infantry) or 18" (Light Vehicle). Cannot shoot.
+Use for repositioning or closing on objectives.
+FIRE
+Unit stays still and fires at full accuracy.
+Most accurate shooting order; useful for weapons teams.
+DOWN
+Take cover; cannot move or shoot. Gain +2 cover save vs shooting.
+Best survival order under fire.
+RALLY
+Remove D3+1 Pins, cannot move or shoot.
+Used to recover pinned/suppressed units.
+AMBUSH
+Wait in overwatch; may fire later in opponent’s turn.
+Optional advanced teaching rule.
+RESERVE
+Unit starts off table; enters from friendly edge on later turn.
+Advanced play only.
+
+
+2. ORDER TESTS & PINNING
+Order Tests: Required if unit has 2+ Pins.
+Roll 2D6 ≤ (Morale − number of Pins).
+Success = order carried out. Failure = unit goes Down instead.
+Officer within 6" grants +1 Morale bonus.
+Pinning:
+Every hit (even if no casualty) = +1 Pin marker.
+Each Pin = –1 to Order Tests.
+Remove Pins by Rally (D3+1 Pins) or passing Morale in Close Combat.
+3. SHOOTING MODIFIERS
+Condition
+Modifier
+Base (Short Range, Open)
+3+ to hit
+Long Range
++1
+Target Moved (Advance/Run)
++1
+Shooter Moved (Advance)
++1
+Soft Cover (trees, fences)
++1
+Hard Cover (buildings, bunkers)
++2
+Target is Down
++1
+Small Team (3 or fewer models)
++1
+Recce Vehicle (Evasive Move)
++1
+Night / Heavy Smoke
++1 or +2
+
+All modifiers cumulative. Roll D6 and apply total modifiers to determine hit chance.
+4. COMMON WEAPON RANGES
+Weapon
+Short Range
+Long Range
+Notes
+Rifle
+NA
+24"
+Basic infantry weapon
+SMG
+NA
+12"
++1 To Hit at short range
+LMG
+NA
+30"
+4 shots
+MMG
+NA
+36"
+Vehicle or tripod mounted
+Light Mortar
+Indirect
+12"-24" min
+2" HE template
+Medium Mortar
+Indirect
+24"-60"
+3" HE template
+Bazooka / Panzerschreck
+NA
+24"
+Pen +6
+Light AT Gun
+NA
+36"
+Pen +4
+Medium AT Gun
+NA
+48"
+Pen +5
+Vehicle MG
+NA
+36"
+Co-axial or hull mounted
+
+
+5. ASSAULT (CLOSE COMBAT)
+Procedure:
+Must start within 6"; declare Run into Assault.
+Defender may react by firing if eligible.
+Attacker moves into base contact.
+Both roll 1 attack per model.
+Compare casualties; loser removed or retreats D6".
+Winner consolidates D6" and removes all Pins.
+Bonuses:
+SMG / Assault Rifle: +1 to hit.
+Tough Fighter / Fanatic apply as per unit rules.
+
+6. COVER MODIFIERS
+Cover Type
+Modifier
+Examples
+Light
++1
+Bushes, fences, low walls
+Hard
++2
+Buildings, stone, trenches
+Smoke / Night
++1–2
+LOS partially or fully blocked
+Down + Cover
+Stack both
+Example: Hard (+2) + Down (+1) = +3 total
+
+
+7. VEHICLE QUICK RULES
+Action
+Description
+Advance
+9" (Light) / 6" (Medium), fire one weapon.
+Run
+Double move, no shooting.
+Pivot
+Free at start or end of move.
+Small Arms vs Vehicle
+Only damage on 6+ (Light).
+AT Damage Table
+1-2 Shaken (+1 Pin), 3-4 Immobilized, 5-6 Destroyed.
+
+
+8. TURN SEQUENCE
+Draw Order Die from bag.
+Assign Order and resolve unit action.
+Repeat until all dice drawn.
+End Phase: remove smoke, check objectives, advance turn marker.
+9. KEY TERMS
+HE (X): High Explosive; number = template size in inches.
+Pins: Suppression markers; reduce unit efficiency.
+Morale: Discipline (Regular 9 / Veteran 10 / Inexperienced 8).
+Officer Bonus: +1 Morale to nearby units within 6".
+Recce Reaction: Eligible vehicles may make evasive move when targeted.
+Rift Die (K47): Roll each turn for Rift events and effects.
+Printing Notes
+Print one per player, single-sided on 8.5"x11" (US Letter) or A4.
+Use landscape layout and laminate for reuse. Place at table edge with scenario and turn tracker sheets.
+
+
+
+
